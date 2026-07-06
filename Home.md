@@ -2,6 +2,8 @@
 
 Core Geographic Information System (GIS) library containing coordinate reference systems, geometric map projections, and geospatial dataset queries.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.BDL](https://github.com/ZiolkowskiJakub/DiGi.BDL/wiki)
 *   [DiGi.BDOT10k](https://github.com/ZiolkowskiJakub/DiGi.BDOT10k/wiki)
