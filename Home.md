@@ -1,5 +1,3 @@
-# DiGi.GIS Wiki
-
 Core Geographic Information System (GIS) library containing coordinate reference systems, geometric map projections, and geospatial dataset queries.
 
 * **Target Framework:** `netstandard2.0`
