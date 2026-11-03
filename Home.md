@@ -2,6 +2,9 @@ Core Geographic Information System (GIS) library containing coordinate reference
 
 * **Target Framework:** `netstandard2.0`
 
+### 📖 Guides
+*   [Orthophoto Inventory](Orthophoto-Inventory): GUGiK archival orthophoto index, probes, duplicate rule, usability rubric and the 2026-11-03 production run
+
 ### 🔗 Dependencies
 *   [DiGi.BDL](https://github.com/DiGi-Organization/DiGi.BDL/wiki)
 *   [DiGi.BDOT10k](https://github.com/DiGi-Organization/DiGi.BDOT10k/wiki)
