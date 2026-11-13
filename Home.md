@@ -4,6 +4,7 @@ Core Geographic Information System (GIS) library containing coordinate reference
 
 ### 📖 Guides
 *   [Orthophoto Inventory](Orthophoto-Inventory): GUGiK archival orthophoto index, probes, duplicate rule, usability rubric and the 2026-11-03 production run
+*   [Benchmark](Benchmark)— accuracy and threshold-sensitivity measurements, every figure backed by a committed `[Fact]`.
 
 ### 🔗 Dependencies
 *   [DiGi.BDL](https://github.com/DiGi-Organization/DiGi.BDL/wiki)
